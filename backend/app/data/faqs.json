@@ -1,0 +1,452 @@
+[
+  {
+    "id": "admissions_001",
+    "category": "Admissions",
+    "question": "How can I apply for undergraduate admission?",
+    "answer": "Prospective undergraduate students typically submit an online application form through the admissions portal, upload academic transcripts and identification documents, and pay the application processing fee before the published deadline."
+  },
+  {
+    "id": "admissions_002",
+    "category": "Admissions",
+    "question": "What documents are required for an admission application?",
+    "answer": "A standard application packet includes official high school or prior college transcripts, a government-issued photo ID, proof of language proficiency if applicable, and any program-specific personal statement or portfolio."
+  },
+  {
+    "id": "admissions_003",
+    "category": "Admissions",
+    "question": "Can I check my admission application status online?",
+    "answer": "Applicants can log in to the Admissions Portal using their applicant ID and password to view real-time status updates, missing document alerts, and decision notifications."
+  },
+  {
+    "id": "admissions_004",
+    "category": "Admissions",
+    "question": "How do transfer students apply from another university?",
+    "answer": "Transfer applicants submit the standard admission form along with official transcripts from all previously attended institutions and course syllabi so the academic committee can evaluate transferable credits."
+  },
+  {
+    "id": "admissions_005",
+    "category": "Admissions",
+    "question": "Are international students eligible for admission?",
+    "answer": "Yes, international applicants are welcome to apply. In addition to standard academic records, requirements include translated credentials, English proficiency test scores, and financial documentation for visa sponsorship."
+  },
+  {
+    "id": "admissions_006",
+    "category": "Admissions",
+    "question": "Can I defer my admission offer to a later semester?",
+    "answer": "Admitted students who wish to postpone enrollment may submit a deferral request through the Admissions Office before the semester deposit deadline; approvals depend on program capacity."
+  },
+  {
+    "id": "admissions_007",
+    "category": "Admissions",
+    "question": "What is the minimum GPA requirement for graduate admission?",
+    "answer": "Graduate programs typically look for a cumulative GPA equivalent to 3.0 on a 4.0 scale, though departments may also consider research experience, test scores, and recommendation letters."
+  },
+  {
+    "id": "admissions_008",
+    "category": "Admissions",
+    "question": "How do I appeal an admission decision?",
+    "answer": "Applicants who have significant new academic information not included in their original file can submit a written appeal request to the Admissions Review Committee within two weeks of receiving the decision."
+  },
+  {
+    "id": "registration_001",
+    "category": "Registration & Enrollment",
+    "question": "How do I register for courses each semester?",
+    "answer": "Students log in to the Student Information System during their assigned registration window, search for open course sections by department or code, add courses to their cart, and confirm enrollment."
+  },
+  {
+    "id": "registration_002",
+    "category": "Registration & Enrollment",
+    "question": "How can I add or drop a course after classes begin?",
+    "answer": "Course changes can be made online during the designated add/drop period at the start of the term. After that window closes, dropping a class generally requires submitting a withdrawal form with advisor approval."
+  },
+  {
+    "id": "registration_003",
+    "category": "Registration & Enrollment",
+    "question": "What should I do if a required course is full?",
+    "answer": "If a section has reached capacity, you can join the automated waitlist in the registration portal or contact your academic advisor to ask about alternative sections or capacity overrides."
+  },
+  {
+    "id": "registration_004",
+    "category": "Registration & Enrollment",
+    "question": "How many credit hours constitute full-time enrollment?",
+    "answer": "Undergraduate students taking 12 or more credit hours per semester are classified as full-time, while graduate full-time status often starts at 9 credit hours."
+  },
+  {
+    "id": "registration_005",
+    "category": "Registration & Enrollment",
+    "question": "Why is there a registration hold on my account?",
+    "answer": "Registration holds are commonly placed for unpaid balances, missing immunization or admission documents, or mandatory academic advising requirements. Check the Holds tab in your student portal to see which office can clear it."
+  },
+  {
+    "id": "registration_006",
+    "category": "Registration & Enrollment",
+    "question": "How do I request a prerequisite override for a course?",
+    "answer": "To enroll in a course without having completed its listed prerequisite on record, submit a prerequisite override request to the course instructor and department chair with supporting evidence of equivalent coursework."
+  },
+  {
+    "id": "registration_007",
+    "category": "Registration & Enrollment",
+    "question": "How can I obtain an official enrollment verification letter?",
+    "answer": "Enrollment verification letters confirming your active student status and credit load can be generated directly from the Registrar section of the student portal or requested at the Enrollment Services counter."
+  },
+  {
+    "id": "registration_008",
+    "category": "Registration & Enrollment",
+    "question": "How do I apply for a leave of absence or semester deferral?",
+    "answer": "Continuing students who need to pause their studies for a semester can submit a Leave of Absence form to the Registrar before classes start so their active student record remains preserved."
+  },
+  {
+    "id": "programs_001",
+    "category": "Academic Programs",
+    "question": "What undergraduate degree programs are offered?",
+    "answer": "Degree offerings span Computer Science, Software Engineering, Business Administration, Civil Engineering, Economics, and Applied Sciences. Visit the Academic Catalog for full curriculum maps."
+  },
+  {
+    "id": "programs_002",
+    "category": "Academic Programs",
+    "question": "How do I change my academic major or program?",
+    "answer": "Students wishing to switch majors should first meet with an advisor in the target department, verify they meet transition prerequisites, and submit a Change of Major request form to the Registrar."
+  },
+  {
+    "id": "programs_003",
+    "category": "Academic Programs",
+    "question": "Can I declare a minor alongside my primary major?",
+    "answer": "Yes, eligible undergraduate students may add a minor after completing their first academic year by filing a Minor Declaration form approved by both their primary advisor and the minor department."
+  },
+  {
+    "id": "programs_004",
+    "category": "Academic Programs",
+    "question": "Where can I find the curriculum and credit requirements for my degree?",
+    "answer": "Degree requirements, core course sequences, and elective rules are published in the annual University Academic Catalog and tracked interactively in your Degree Audit dashboard."
+  },
+  {
+    "id": "programs_005",
+    "category": "Academic Programs",
+    "question": "Are evening or online degree programs available?",
+    "answer": "Selected certificate and graduate programs offer hybrid or evening schedules to support working students; availability varies by department each academic year."
+  },
+  {
+    "id": "programs_006",
+    "category": "Academic Programs",
+    "question": "How do honors or accelerated degree tracks work?",
+    "answer": "Honors tracks provide enriched seminars and capstone research opportunities, while accelerated bachelor-to-master options allow high-standing seniors to apply a limited number of graduate credits toward both degrees."
+  },
+  {
+    "id": "programs_007",
+    "category": "Academic Programs",
+    "question": "How can I apply for a student exchange or study abroad semester?",
+    "answer": "Students in good academic standing can apply through the Global Programs Office one semester in advance, selecting partner universities with pre-approved course equivalencies."
+  },
+  {
+    "id": "fees_001",
+    "category": "Fees & Payments",
+    "question": "What payment methods are accepted for tuition and fees?",
+    "answer": "Tuition invoices can generally be paid online via debit/credit card or bank transfer through the Student Finance portal, or in person via certified bank deposit slip at the Bursar Office."
+  },
+  {
+    "id": "fees_002",
+    "category": "Fees & Payments",
+    "question": "Can I pay my semester tuition in monthly installments?",
+    "answer": "A tuition installment plan allows students to split semester charges into scheduled monthly payments after an initial down payment and a nominal administrative setup fee."
+  },
+  {
+    "id": "fees_003",
+    "category": "Fees & Payments",
+    "question": "What happens if my tuition payment is late?",
+    "answer": "Payments received after the posted billing due date may incur a late-payment fee and place a financial hold on course registration and official transcript releases until the balance is settled."
+  },
+  {
+    "id": "fees_004",
+    "category": "Fees & Payments",
+    "question": "How do scholarships and financial aid get applied to my bill?",
+    "answer": "Approved merit scholarships and financial aid awards appear as anticipated credits on your student billing statement before the term starts and are disbursed once enrollment is verified."
+  },
+  {
+    "id": "fees_005",
+    "category": "Fees & Payments",
+    "question": "What is the tuition refund policy if I withdraw from a course?",
+    "answer": "Under the standard refund schedule, dropping a course during the first week yields a full tuition adjustment, with prorated reductions during the second week and no refund after the withdrawal cutoff."
+  },
+  {
+    "id": "fees_006",
+    "category": "Fees & Payments",
+    "question": "Where can I download my tuition invoice or payment receipt?",
+    "answer": "Itemized billing statements and downloadable PDF payment receipts are available anytime under the Billing & Statements tab in the Student Finance portal."
+  },
+  {
+    "id": "fees_007",
+    "category": "Fees & Payments",
+    "question": "Are there separate fees for laboratory or studio courses?",
+    "answer": "Certain engineering, science, and design courses carry a lab or materials fee to cover specialized equipment, consumables, and software licenses."
+  },
+  {
+    "id": "fees_008",
+    "category": "Fees & Payments",
+    "question": "How do I apply for merit-based scholarships?",
+    "answer": "Entering students are automatically evaluated for baseline entrance awards, while continuing students can submit the annual Scholarship Renewal & Merit Application through the Financial Aid portal."
+  },
+  {
+    "id": "exams_001",
+    "category": "Examinations",
+    "question": "Where can I view the final examination timetable?",
+    "answer": "Final exam dates, times, and room assignments are published roughly three weeks before finals week on the Examination Office portal and inside your student schedule."
+  },
+  {
+    "id": "exams_002",
+    "category": "Examinations",
+    "question": "What should I do if two of my final exams are scheduled at the same time?",
+    "answer": "If you have a direct exam time conflict, notify the Examinations Office immediately using the Exam Conflict Resolution form at least ten days before finals so an alternate sitting can be arranged."
+  },
+  {
+    "id": "exams_003",
+    "category": "Examinations",
+    "question": "How do I request a makeup exam for medical or emergency reasons?",
+    "answer": "Students who miss an exam due to documented illness or an urgent family emergency must submit a Makeup Exam Petition with supporting medical or official documentation within 48 hours of the missed exam."
+  },
+  {
+    "id": "exams_004",
+    "category": "Examinations",
+    "question": "How is the university grading scale structured?",
+    "answer": "The 4.0 grading scale assigns letter grades from A (4.0) down to D (1.0) and F (0.0), with Pass/Fail or Incomplete notations used only for approved special designations."
+  },
+  {
+    "id": "exams_005",
+    "category": "Examinations",
+    "question": "How can I request a grade review or exam re-evaluation?",
+    "answer": "If you believe a grading error occurred, first discuss the paper with your instructor during office hours; if unresolved, submit a formal Grade Appeal within ten business days of grade publication."
+  },
+  {
+    "id": "exams_006",
+    "category": "Examinations",
+    "question": "What identification and items are allowed in the exam hall?",
+    "answer": "Students must bring a valid physical Student ID card and approved writing tools. Mobile phones, smartwatches, and unauthorized notes are prohibited unless the instructor explicitly permits open-book materials."
+  },
+  {
+    "id": "exams_007",
+    "category": "Examinations",
+    "question": "How do students with disabilities request exam accommodations?",
+    "answer": "Students needing extended time, assistive technology, or a low-distraction testing room should register with Accessibility Services early in the semester to establish an official accommodation letter."
+  },
+  {
+    "id": "exams_008",
+    "category": "Examinations",
+    "question": "When are final semester grades released?",
+    "answer": "Instructors typically submit final grades within one week after the examination period ends, after which grades appear automatically on your unofficial grade report in the student portal."
+  },
+  {
+    "id": "calendar_001",
+    "category": "Academic Calendar",
+    "question": "When does the Fall and Spring academic semester usually begin?",
+    "answer": "On the academic calendar, Fall classes typically open in early September and conclude in December, while Spring classes run from late January through May."
+  },
+  {
+    "id": "calendar_002",
+    "category": "Academic Calendar",
+    "question": "Where can I find key semester deadlines and holidays?",
+    "answer": "All official term start dates, add/drop cutoffs, withdrawal deadlines, and public holidays are compiled on the Academic Calendar page maintained by the Registrar."
+  },
+  {
+    "id": "calendar_003",
+    "category": "Academic Calendar",
+    "question": "Are summer courses offered between regular semesters?",
+    "answer": "Yes, the Summer Session runs for six to eight weeks between June and August, offering accelerated core courses and select electives."
+  },
+  {
+    "id": "calendar_004",
+    "category": "Academic Calendar",
+    "question": "What is the last day to withdraw from a course without academic penalty?",
+    "answer": "The Withdrawal (W) deadline typically falls around week ten of a fifteen-week semester. Check the current term Academic Calendar for the exact cutoff date."
+  },
+  {
+    "id": "calendar_005",
+    "category": "Academic Calendar",
+    "question": "When does orientation week take place for new students?",
+    "answer": "New Student Orientation is generally scheduled during the week immediately preceding the first day of Fall or Spring classes and includes campus tours, advising sessions, and ID pickup."
+  },
+  {
+    "id": "calendar_006",
+    "category": "Academic Calendar",
+    "question": "When do course registration windows open for continuing students?",
+    "answer": "Continuing student registration windows usually open roughly six weeks before the next semester begins, prioritized by earned credit hours and academic standing."
+  },
+  {
+    "id": "calendar_007",
+    "category": "Academic Calendar",
+    "question": "Are classes held during national or public holidays?",
+    "answer": "University instruction and administrative offices normally pause on recognized national holidays listed in the Academic Calendar, with make-up instruction scheduled only if required by credit-hour standards."
+  },
+  {
+    "id": "services_001",
+    "category": "Student Services",
+    "question": "How do I get or replace my Student ID card?",
+    "answer": "New students upload a passport-style photo online and pick up their Student ID at the Campus Card Office during orientation. Lost or damaged cards can be replaced for a replacement fee."
+  },
+  {
+    "id": "services_002",
+    "category": "Student Services",
+    "question": "How can I contact my academic advisor?",
+    "answer": "Your assigned academic advisor's name, email, and office booking link appear on the home dashboard of your Student Portal under Advising."
+  },
+  {
+    "id": "services_003",
+    "category": "Student Services",
+    "question": "How do I reset my university email or portal password?",
+    "answer": "Use the Self-Service Password Reset link on the single sign-on page with your recovery phone or email, or visit the IT Help Desk with your photo ID if your account is locked."
+  },
+  {
+    "id": "services_004",
+    "category": "Student Services",
+    "question": "What health and counseling services are available on campus?",
+    "answer": "The Student Wellness Center provides primary medical consultations, basic immunizations, and confidential short-term mental health counseling appointments for enrolled students."
+  },
+  {
+    "id": "services_005",
+    "category": "Student Services",
+    "question": "How can I access career counseling and internship placement support?",
+    "answer": "The Career Development Center offers resume reviews, mock interviews, career fairs, and an online internship job board accessible with your university credentials."
+  },
+  {
+    "id": "services_006",
+    "category": "Student Services",
+    "question": "Where can I get free tutoring or writing assistance?",
+    "answer": "Peer tutoring for mathematics, programming, and science courses as well as one-on-one essay feedback are available through the Academic Success Center by appointment or drop-in."
+  },
+  {
+    "id": "services_007",
+    "category": "Student Services",
+    "question": "How do I join a student club or campus organization?",
+    "answer": "Browse active academic, cultural, and sports clubs on the Student Life directory or attend the Student Activities Fair held at the beginning of each semester to sign up."
+  },
+  {
+    "id": "services_008",
+    "category": "Student Services",
+    "question": "What support does the International Student Office provide?",
+    "answer": "The International Student Office assists with visa compliance documentation, arrival orientation, cultural integration programs, and work-authorization guidance."
+  },
+  {
+    "id": "graduation_001",
+    "category": "Graduation",
+    "question": "How do I apply for graduation?",
+    "answer": "Prospective graduates must submit an online Graduation Application through the Registrar portal during the first month of their final semester so a formal degree audit can be conducted."
+  },
+  {
+    "id": "graduation_002",
+    "category": "Graduation",
+    "question": "What are the general requirements to be eligible for graduation?",
+    "answer": "Graduation eligibility requires completing all required program credits, satisfying general education and residency rules, achieving the minimum cumulative GPA, and clearing any financial or library holds."
+  },
+  {
+    "id": "graduation_003",
+    "category": "Graduation",
+    "question": "How does the graduation clearance process work?",
+    "answer": "Before diplomas are released, graduating candidates complete an automated clearance check across the Library, Finance/Bursar, Residence Life, and Academic Department offices."
+  },
+  {
+    "id": "graduation_004",
+    "category": "Graduation",
+    "question": "When and where is the commencement ceremony held?",
+    "answer": "Annual commencement ceremonies are traditionally held at the end of the Spring semester in the Main University Auditorium, with detailed schedules and guest ticket instructions emailed to candidates."
+  },
+  {
+    "id": "graduation_005",
+    "category": "Graduation",
+    "question": "How do I order my graduation cap and gown?",
+    "answer": "Academic regalia orders open through the Campus Bookstore portal about two months before commencement, where graduating students select their height, degree level, and pickup option."
+  },
+  {
+    "id": "graduation_006",
+    "category": "Graduation",
+    "question": "When will I receive my official diploma after graduation?",
+    "answer": "After final grades are posted and degree conferral is certified, printed diplomas are typically ready for pickup or insured mailing within four to six weeks."
+  },
+  {
+    "id": "graduation_007",
+    "category": "Graduation",
+    "question": "How are Latin honors or graduation distinctions awarded?",
+    "answer": "Honors distinctions such as Cum Laude, Magna Cum Laude, and Summa Cum Laude are determined by final cumulative GPA thresholds and completion of minimum institutional credits."
+  },
+  {
+    "id": "transcripts_001",
+    "category": "Transcripts & Records",
+    "question": "How do I request an official academic transcript?",
+    "answer": "Official sealed paper or certified electronic transcripts can be ordered through the Registrar Transcript Portal by verifying your identity, selecting delivery destinations, and paying any standard processing fee."
+  },
+  {
+    "id": "transcripts_002",
+    "category": "Transcripts & Records",
+    "question": "How can I download an unofficial transcript for free?",
+    "answer": "Current students can view and download a free PDF copy of their unofficial academic transcript at any time from the Academic Records section of the student portal."
+  },
+  {
+    "id": "transcripts_003",
+    "category": "Transcripts & Records",
+    "question": "How long does it take to process a transcript request?",
+    "answer": "Electronic official transcripts are typically issued within one to two business days, whereas printed and stamped transcripts may require three to five business days plus postal delivery time."
+  },
+  {
+    "id": "transcripts_004",
+    "category": "Transcripts & Records",
+    "question": "How do I update my legal name or address in university records?",
+    "answer": "Mailing addresses and phone numbers can be edited directly in your student profile, while legal name changes require submitting a Record Update form with official government documentation to the Registrar."
+  },
+  {
+    "id": "transcripts_005",
+    "category": "Transcripts & Records",
+    "question": "How can an employer or external institution verify my degree?",
+    "answer": "Employers and third-party agencies can verify degree conferral and enrollment dates through the Registrar's Degree Verification service with written student consent."
+  },
+  {
+    "id": "transcripts_006",
+    "category": "Transcripts & Records",
+    "question": "Can I get a replacement copy if my diploma was lost or damaged?",
+    "answer": "Alumni may order a certified duplicate diploma from the Registrar Office by submitting a Replacement Diploma request, proof of identity, and the reissuance fee."
+  },
+  {
+    "id": "transcripts_007",
+    "category": "Transcripts & Records",
+    "question": "Are my academic records kept confidential from third parties?",
+    "answer": "Yes, student educational records are protected under institutional privacy policies and cannot be shared with parents, employers, or external parties without written student authorization."
+  },
+  {
+    "id": "facilities_001",
+    "category": "Campus Facilities",
+    "question": "What are the opening hours of the university library?",
+    "answer": "During regular semesters, the Main Library operates extended weekday hours from morning until late evening, with 24-hour study zones opened during midterm and final examination weeks."
+  },
+  {
+    "id": "facilities_002",
+    "category": "Campus Facilities",
+    "question": "How do I connect to the campus Wi-Fi network?",
+    "answer": "Select the secure campus wireless network (CampusNet-Secure) on your laptop or phone and sign in with your university username and password; guest access is available via temporary visitor passes."
+  },
+  {
+    "id": "facilities_003",
+    "category": "Campus Facilities",
+    "question": "How can students book a group study room or computer lab?",
+    "answer": "Group study rooms in the library and shared innovation hubs can be reserved online for up to two hours per day using the Campus Space Booking portal with your student email."
+  },
+  {
+    "id": "facilities_004",
+    "category": "Campus Facilities",
+    "question": "Is campus shuttle transportation or student parking available?",
+    "answer": "The inter-campus shuttle loop runs between residence halls, academic buildings, and the transit hub during class hours, and semester parking permits can be purchased via Campus Security."
+  },
+  {
+    "id": "facilities_005",
+    "category": "Campus Facilities",
+    "question": "How do I apply for on-campus student housing or dormitories?",
+    "answer": "New and returning students interested in on-campus housing submit a Residence Hall Application through the Housing Portal along with roommate preferences and a housing deposit before the priority deadline."
+  },
+  {
+    "id": "facilities_006",
+    "category": "Campus Facilities",
+    "question": "Where are printing and photocopying services located on campus?",
+    "answer": "Cloud-enabled printers and scanners are located in the Main Library, Engineering Atrium, and Student Union; students tap their Student ID card to release print jobs using their semester print quota."
+  },
+  {
+    "id": "facilities_007",
+    "category": "Campus Facilities",
+    "question": "What dining halls and sports facilities are open to students?",
+    "answer": "Campus dining commons offer daily meal plans and grab-and-go cafes, while enrolled students receive complimentary access to the Campus Recreation Center gym, indoor courts, and track with a valid Student ID."
+  }
+]

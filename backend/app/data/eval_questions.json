@@ -1,0 +1,310 @@
+[
+  {
+    "id": "val_001",
+    "split": "validation",
+    "group": "same_wording",
+    "question": "How can I apply for undergraduate admission to the university?",
+    "expected_faq_id": "admissions_001"
+  },
+  {
+    "id": "val_002",
+    "split": "validation",
+    "group": "same_wording",
+    "question": "What documents are required for admission application?",
+    "expected_faq_id": "admissions_002"
+  },
+  {
+    "id": "val_003",
+    "split": "validation",
+    "group": "same_wording",
+    "question": "How do I request an official academic transcript?",
+    "expected_faq_id": "transcripts_001"
+  },
+  {
+    "id": "val_004",
+    "split": "validation",
+    "group": "same_wording",
+    "question": "How do I connect to campus Wi-Fi network?",
+    "expected_faq_id": "facilities_002"
+  },
+  {
+    "id": "val_005",
+    "split": "validation",
+    "group": "paraphrased",
+    "question": "What do I need to do to enroll in classes for the new term?",
+    "expected_faq_id": "registration_001"
+  },
+  {
+    "id": "val_006",
+    "split": "validation",
+    "group": "paraphrased",
+    "question": "I lost my university ID card, how do I get a new one?",
+    "expected_faq_id": "services_001"
+  },
+  {
+    "id": "val_007",
+    "split": "validation",
+    "group": "paraphrased",
+    "question": "Can I split my tuition bill into monthly payments?",
+    "expected_faq_id": "fees_002"
+  },
+  {
+    "id": "val_008",
+    "split": "validation",
+    "group": "paraphrased",
+    "question": "I was sick and missed my exam, how can I reschedule it?",
+    "expected_faq_id": "exams_003"
+  },
+  {
+    "id": "val_009",
+    "split": "validation",
+    "group": "paraphrased",
+    "question": "How do I switch to a different degree major?",
+    "expected_faq_id": "programs_002"
+  },
+  {
+    "id": "val_010",
+    "split": "validation",
+    "group": "misspelled",
+    "question": "How to reqest an offical transcrpt?",
+    "expected_faq_id": "transcripts_001"
+  },
+  {
+    "id": "val_011",
+    "split": "validation",
+    "group": "misspelled",
+    "question": "What hapens if tution paymnt is late?",
+    "expected_faq_id": "fees_003"
+  },
+  {
+    "id": "val_012",
+    "split": "validation",
+    "group": "misspelled",
+    "question": "How do I aply for graduaton ceremny?",
+    "expected_faq_id": "graduation_001"
+  },
+  {
+    "id": "val_013",
+    "split": "validation",
+    "group": "misspelled",
+    "question": "Where is the final examinatn timetble?",
+    "expected_faq_id": "exams_001"
+  },
+  {
+    "id": "val_014",
+    "split": "validation",
+    "group": "incomplete",
+    "question": "tuition refund",
+    "expected_faq_id": "fees_005"
+  },
+  {
+    "id": "val_015",
+    "split": "validation",
+    "group": "incomplete",
+    "question": "library hours",
+    "expected_faq_id": "facilities_001"
+  },
+  {
+    "id": "val_016",
+    "split": "validation",
+    "group": "incomplete",
+    "question": "password reset",
+    "expected_faq_id": "services_003"
+  },
+  {
+    "id": "val_017",
+    "split": "validation",
+    "group": "incomplete",
+    "question": "dormitory housing",
+    "expected_faq_id": "facilities_005"
+  },
+  {
+    "id": "val_018",
+    "split": "validation",
+    "group": "out_of_domain",
+    "question": "Can you analyze the bitcoin market trend for this week?",
+    "expected_faq_id": null
+  },
+  {
+    "id": "val_019",
+    "split": "validation",
+    "group": "out_of_domain",
+    "question": "What is the best recipe for homemade pepperoni pizza?",
+    "expected_faq_id": null
+  },
+  {
+    "id": "val_020",
+    "split": "validation",
+    "group": "out_of_domain",
+    "question": "Who won the Champions League football match yesterday?",
+    "expected_faq_id": null
+  },
+  {
+    "id": "val_021",
+    "split": "validation",
+    "group": "out_of_domain",
+    "question": "How do I fix a NullPointerException in Java?",
+    "expected_faq_id": null
+  },
+  {
+    "id": "val_022",
+    "split": "validation",
+    "group": "out_of_domain",
+    "question": "What will the weather forecast be in Tokyo tomorrow?",
+    "expected_faq_id": null
+  },
+  {
+    "id": "test_001",
+    "split": "test",
+    "group": "same_wording",
+    "question": "Can I check my admission application status online?",
+    "expected_faq_id": "admissions_003"
+  },
+  {
+    "id": "test_002",
+    "split": "test",
+    "group": "same_wording",
+    "question": "How can I add or drop a course after classes begin?",
+    "expected_faq_id": "registration_002"
+  },
+  {
+    "id": "test_003",
+    "split": "test",
+    "group": "same_wording",
+    "question": "How do scholarships and financial aid apply to my bill?",
+    "expected_faq_id": "fees_004"
+  },
+  {
+    "id": "test_004",
+    "split": "test",
+    "group": "same_wording",
+    "question": "How do I apply for merit-based scholarships?",
+    "expected_faq_id": "fees_008"
+  },
+  {
+    "id": "test_005",
+    "split": "test",
+    "group": "paraphrased",
+    "question": "The class I want has no seats left, what are my options?",
+    "expected_faq_id": "registration_003"
+  },
+  {
+    "id": "test_006",
+    "split": "test",
+    "group": "paraphrased",
+    "question": "How do I prove to an employer that I am currently enrolled?",
+    "expected_faq_id": "registration_007"
+  },
+  {
+    "id": "test_007",
+    "split": "test",
+    "group": "paraphrased",
+    "question": "I think my final exam was scored unfairly, how can I challenge the grade?",
+    "expected_faq_id": "exams_005"
+  },
+  {
+    "id": "test_008",
+    "split": "test",
+    "group": "paraphrased",
+    "question": "Where can I grab a free copy of my grade history?",
+    "expected_faq_id": "transcripts_002"
+  },
+  {
+    "id": "test_009",
+    "split": "test",
+    "group": "paraphrased",
+    "question": "How do I reserve a study room in the library?",
+    "expected_faq_id": "facilities_003"
+  },
+  {
+    "id": "test_010",
+    "split": "test",
+    "group": "misspelled",
+    "question": "How to get a replacemnt stdent id card?",
+    "expected_faq_id": "services_001"
+  },
+  {
+    "id": "test_011",
+    "split": "test",
+    "group": "misspelled",
+    "question": "When does orientaton week start for new studnts?",
+    "expected_faq_id": "calendar_005"
+  },
+  {
+    "id": "test_012",
+    "split": "test",
+    "group": "misspelled",
+    "question": "How to aply for studnt exchnge program?",
+    "expected_faq_id": "programs_007"
+  },
+  {
+    "id": "test_013",
+    "split": "test",
+    "group": "misspelled",
+    "question": "Why is there a registation hold on my acount?",
+    "expected_faq_id": "registration_005"
+  },
+  {
+    "id": "test_014",
+    "split": "test",
+    "group": "incomplete",
+    "question": "graduation requirements",
+    "expected_faq_id": "graduation_002"
+  },
+  {
+    "id": "test_015",
+    "split": "test",
+    "group": "incomplete",
+    "question": "summer courses",
+    "expected_faq_id": "calendar_003"
+  },
+  {
+    "id": "test_016",
+    "split": "test",
+    "group": "incomplete",
+    "question": "exam conflict",
+    "expected_faq_id": "exams_002"
+  },
+  {
+    "id": "test_017",
+    "split": "test",
+    "group": "incomplete",
+    "question": "campus shuttle parking",
+    "expected_faq_id": "facilities_004"
+  },
+  {
+    "id": "test_018",
+    "split": "test",
+    "group": "out_of_domain",
+    "question": "Can you recommend a good laptop for gaming under 1000 dollars?",
+    "expected_faq_id": null
+  },
+  {
+    "id": "test_019",
+    "split": "test",
+    "group": "out_of_domain",
+    "question": "How much does car insurance cost per month in California?",
+    "expected_faq_id": null
+  },
+  {
+    "id": "test_020",
+    "split": "test",
+    "group": "out_of_domain",
+    "question": "Write a poem about autumn leaves falling in the forest.",
+    "expected_faq_id": null
+  },
+  {
+    "id": "test_021",
+    "split": "test",
+    "group": "out_of_domain",
+    "question": "What are the symptoms of seasonal flu and how is it treated?",
+    "expected_faq_id": null
+  },
+  {
+    "id": "test_022",
+    "split": "test",
+    "group": "out_of_domain",
+    "question": "How do I deploy a Kubernetes cluster on AWS EKS?",
+    "expected_faq_id": null
+  }
+]
